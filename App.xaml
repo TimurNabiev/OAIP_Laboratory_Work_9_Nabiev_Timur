@@ -1,0 +1,9 @@
+﻿<Application x:Class="OAIP_Laboratory_Work_9_Nabiev_Timur.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:OAIP_Laboratory_Work_9_Nabiev_Timur"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+         
+    </Application.Resources>
+</Application>
